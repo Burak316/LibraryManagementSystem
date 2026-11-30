@@ -85,7 +85,6 @@
             txtEmail.Name = "txtEmail";
             txtEmail.Size = new Size(318, 27);
             txtEmail.TabIndex = 4;
-            txtEmail.TextChanged += textBox1_TextChanged;
             // 
             // txtPassword
             // 
@@ -123,9 +122,11 @@
             chkBoxPassword.TabIndex = 8;
             chkBoxPassword.Text = "Show Password";
             chkBoxPassword.UseVisualStyleBackColor = true;
+            chkBoxPassword.CheckedChanged += chkBoxPassword_CheckedChanged;
             // 
             // LoginForm
             // 
+            AcceptButton = btnLogin;
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(448, 546);

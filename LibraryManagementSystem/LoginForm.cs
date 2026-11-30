@@ -7,9 +7,16 @@ namespace LibraryManagementSystem
             InitializeComponent();
         }
 
-        private void textBox1_TextChanged(object sender, EventArgs e)
+        private void chkBoxPassword_CheckedChanged(object sender, EventArgs e)
         {
-
+            if (chkBoxPassword.Checked)
+            {
+                txtPassword.UseSystemPasswordChar = false;
+            }
+            else
+            {
+                txtPassword.UseSystemPasswordChar = true;
+            }
         }
     }
 }
